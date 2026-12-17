@@ -17,6 +17,7 @@ Notas generales sobre los ingredientes y técnicas usados en las recetas de pana
 | **Cognac o brandy** | Aroma y maduración | Aporta aroma y una pequeña cantidad de líquido/alcohol. | En panadería artesanal se usa en pequeñas dosis; no sustituye el agua principal. |
 | **Vinagre de manzana** | Acidez y conservación | Acidifica ligeramente la masa, puede mejorar la conservación frente a algunos microorganismos y favorecer la percepción de suavidad. | En masas integrales también puede ayudar al sabor y a la estabilidad de la miga. |
 | **Benzoato de sodio** | Conservador | Inhibe el crecimiento de mohos y levaduras en medios ácidos; prolonga la vida de anaquel. | Su efectividad aumenta en pH ácido. Debe pesarse con precisión y usarse dentro de los límites normativos aplicables. |
+| **Gluten vital de trigo** | Refuerzo de proteína/estructura | Aumenta la fuerza y elasticidad de la masa al incrementar las proteínas formadoras de gluten. Mejora la retención de gas, el volumen y la tolerancia al amasado y la fermentación. | Absorbe agua adicional; conviene ajustar la hidratación. En exceso puede dejar la masa tensa o gomosa y la miga correosa. |
 
 ## Propionato de calcio
 
@@ -39,6 +40,18 @@ El **propionato de calcio** es un conservador antimicótico usado comúnmente en
 | **Horneado** | Coagula proteínas, gelatiniza almidones y forma corteza. | La temperatura y el tiempo dependen del tamaño, hidratación y tipo de pan. |
 | **Vapor en horno** | Mantiene la corteza flexible al inicio. | Favorece expansión y corteza crujiente; para bolillo suave se evita. |
 | **Reposo cubierto al salir del horno** | Suaviza la corteza. | El vapor residual atrapado por un paño reduce la dureza de la corteza. |
+
+## Gluten de trigo (gluten vital) y su impacto en la masa
+
+El **gluten vital de trigo** es un concentrado de proteínas (principalmente gliadina y glutenina) obtenido al lavar la harina para separar el almidón. Se usa como mejorador para reforzar harinas con poca proteína o fórmulas que necesitan más estructura.
+
+- **Formación de red**: Al hidratarse y amasarse, las proteínas forman una red viscoelástica que atrapa el gas producido por la levadura.
+- **Fuerza y elasticidad**: Aumenta la tenacidad y la elasticidad de la masa, mejorando la tolerancia al amasado, formado y fermentación.
+- **Volumen y miga**: Favorece mayor volumen y una miga más uniforme por mejor retención de gas.
+- **Absorción de agua**: El gluten absorbe agua; al agregarlo suele ser necesario subir ligeramente la hidratación para mantener una masa manejable.
+- **Manejo**: Dosis moderadas (por ejemplo 2–5% sobre el peso de la harina, según la fuerza de la harina base y el producto) dan cuerpo sin rigidez excesiva.
+- **Exceso**: Demasiado gluten puede volver la masa tensa, difícil de extender y producir una miga gomosa o correosa.
+- **Incorporación**: Mezclarlo en seco con la harina antes de añadir líquidos para evitar grumos y asegurar distribución uniforme.
 
 ## Bolillo reposado
 
