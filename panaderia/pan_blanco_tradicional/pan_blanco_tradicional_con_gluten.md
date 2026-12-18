@@ -1,34 +1,50 @@
-# Pan blanco tradicional enriquecido con gluten
+# Pan blanco tradicional (con ajuste de gluten y levadura)
 
-### Fórmula Ajustada: Bolillo Reposado Elástico (Harina 10 % Proteína + Gluten 70 %)
+## Ingredientes
+
+### Opción A: Harina de 10 g de proteína (refuerzo al 5.0 % de gluten → ~13 % proteína total)
 
 | Ingrediente | Porcentaje | 250g | 500g | 1000g |
 | --- | --- | --- | --- | --- |
-| Harina de trigo (10 g proteína / 100 g) | 100.00 % | 250.0 g | 500.0 g | 1000.0 g |
-| Gluten vital de trigo (70 % proteína) | 5.00 % | 12.5 g | 25.0 g | 50.0 g |
-| Agua purificada | 61.90 % | 154.8 g | 309.5 g | 619.0 g |
-| Miel | 3.50 % | 8.8 g | 17.5 g | 35.0 g |
-| Aceite vegetal neutro | 5.00 % | 12.5 g | 25.0 g | 50.0 g |
-| Sal refinada | 2.00 % | 5.0 g | 10.0 g | 20.0 g |
-| Levadura seca instantánea | 0.80 % | 2.0 g | 4.0 g | 8.0 g |
-| Propionato de calcio | 0.20 % | 0.5 g | 1.0 g | 2.0 g |
-| **Total masa (suma en gramos)** | **178.40 %** | **446.1 g** | **892.0 g** | **1784.0 g** |
+| Harina para pan (10 g prot.) | 95.0 % | 237.5 g | 475.0 g | 950.0 g |
+| Gluten vital de trigo (70 g prot.) | 5.0 % | 12.5 g | 25.0 g | 50.0 g |
+| Agua *(ajustable a 65 %)* | 61.7 % – 65.0 % | 154.2 – 162.5 g | 308.5 – 325.0 g | 617.0 – 650.0 g |
+| Mantequilla o margarina | 7.4 % | 18.5 g | 37.0 g | 74.0 g |
+| Leche en polvo | 3.5 % | 8.8 g | 17.5 g | 35.0 g |
+| Azúcar | 3.3 % | 8.2 g | 16.5 g | 33.0 g |
+| Sal | 2.3 % | 5.8 g | 11.5 g | 23.0 g |
+| Levadura seca | 0.8 % | 2.0 g | 4.0 g | 8.0 g |
+| **Total masa (con 61.7 % agua)** | **179.0 %** | **447.5 g** | **895.0 g** | **1790.0 g** |
+| **Total masa (con 65.0 % agua)** | **182.3 %** | **455.8 g** | **911.5 g** | **1823.0 g** |
 
-### Detalles clave con gluten al 70 %
+### Opción B: Harina de 8 g de proteína (refuerzo al 8.1 % de gluten → ~13 % proteína total)
 
-* **Más cuerpo sin exceso de tensión:** Con un 70 % de proteína, el 30 % restante corresponde principalmente a almidón y fibra residual, por lo que al usar **5.00 %** tendrás una masa muy dócil y fácil de manejar, sin el riesgo de que se ponga excesivamente tensa o "de goma".
-* **Misma base y conservador:** Se conservan la harina de 10 % de proteína, la miel, el aceite al 5 %, la levadura al 0.80 % y el propionato de calcio al 0.20 %.
+| Ingrediente | Porcentaje | 250g | 500g | 1000g |
+| --- | --- | --- | --- | --- |
+| Harina (8 g prot.) | 91.9 % | 229.8 g | 459.5 g | 919.0 g |
+| Gluten vital de trigo (70 g prot.) | 8.1 % | 20.2 g | 40.5 g | 81.0 g |
+| Agua *(recomendado 65 %)* | 61.7 % – 65.0 % | 154.2 – 162.5 g | 308.5 – 325.0 g | 617.0 – 650.0 g |
+| Mantequilla o margarina | 7.4 % | 18.5 g | 37.0 g | 74.0 g |
+| Leche en polvo | 3.5 % | 8.8 g | 17.5 g | 35.0 g |
+| Azúcar | 3.3 % | 8.2 g | 16.5 g | 33.0 g |
+| Sal | 2.3 % | 5.8 g | 11.5 g | 23.0 g |
+| Levadura seca | 0.8 % | 2.0 g | 4.0 g | 8.0 g |
+| **Total masa (con 61.7 % agua)** | **179.0 %** | **447.5 g** | **895.0 g** | **1790.0 g** |
+| **Total masa (con 65.0 % agua)** | **182.3 %** | **455.8 g** | **911.5 g** | **1823.0 g** |
 
 ## Procedimiento
 
-1. **Mezcla de secos:** En un recipiente, mezcla la harina, el gluten vital, la sal, la levadura seca instantánea y el propionato de calcio hasta distribuirlos de forma homogénea.
-2. **Mezcla de líquidos:** En otro recipiente, combina el agua, la miel y el aceite vegetal.
-3. **Integración:** Vierte los líquidos sobre los secos y mezcla hasta formar una masa sin grumos secos.
-4. **Amasado:** Amasa hasta desarrollar una masa suave, elástica y ligeramente tensa (aprox. 10–15 minutos a mano o 8–10 minutos en amasadora a velocidad baja-media). Si la masa se siente muy firme, ajusta con pequeñas salpicaduras de agua.
-5. **Primera fermentación (reposo en frío):** Forma una bola, colócala en un recipiente ligeramente engrasado, cubre y refrigera de 8 a 24 horas (bolillo reposado). La masa debe crecer y mostrar aroma desarrollado sin sobrefermentar.
-6. **División y formado:** Saca la masa del refrigerador, divide en porciones del peso deseado, bolea suavemente y deja reposar 10–15 minutos. Forma los bolillos y colócalos en charola engrasada o con papel para hornear.
-7. **Segunda fermentación:** Cubre y deja fermentar a temperatura ambiente hasta que aumenten su volumen y se vean esponjados (aprox. 45–90 minutos, según temperatura).
-8. **Horneado:** Hornea en horno precalentado a 200 °C por 15–20 minutos, o hasta que la superficie esté dorada y el pan suene hueco al golpear la base.
-9. **Enfriado:** Deja enfriar sobre rejilla. Si se desea corteza más suave, cubre los panes con un paño limpio al salir del horno.
+1. Mida y agregue los ingredientes líquidos al recipiente (agua y mantequilla/margarina).
+2. Mezcle bien en seco la harina, el gluten vital de trigo y la leche en polvo para evitar grumos de gluten. Mida y agregue los ingredientes en polvo al recipiente, excepto la levadura.
+3. Use el dedo para formar un orificio en medio de la harina donde se agregará la levadura. La levadura nunca debe estar en contacto con los líquidos cuando se agreguen los ingredientes. Mida la levadura y colóquela en el orificio.
+4. Coloque el recipiente dentro de la máquina y cierre la tapa.
+5. Oprima la opción "select" para ajustar la opción "Básica".
+6. Oprima el botón "crust color" para ajustarlo en la opción deseada: ligera, media u obscura.
+7. Oprima el botón "start/stop".
 
-*(Nota: Durante el horneado, el pan pierde aproximadamente entre un 10 % y un 15 % de su peso en forma de vapor de agua, por lo que el peso final será ligeramente menor al peso total de la masa.)*
+*(Notas:*
+* *Durante el horneado, el pan pierde aproximadamente entre un 10 % y un 15 % de su peso en forma de vapor de agua, por lo que el peso final del pan horneado será ligeramente menor al peso total de la masa.*
+* *Al añadir gluten vital, revise la masa durante los primeros 5–8 minutos de amasado: si la bola se ve seca o le cuesta integrarse, añada agua poco a poco hasta alcanzar ~65 % de hidratación.)*
+```[cite: 1]
+
+
